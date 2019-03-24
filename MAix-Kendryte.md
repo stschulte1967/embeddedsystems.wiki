@@ -19,3 +19,7 @@ The process is well described in https://hackaday.io/project/162174-kendryte-k21
 The screen for the installation of the visual Cpp build tools is different, but the important thing is to install the Windows 8.1 SDK.
 The other, but correctly described thing is the use of the option -G "Unix Maskefiles". It is correct, you need unix workfiles,
 by default.
+
+# Usage of KendryteIDE
+
+# Usage of Kendryte Toolchain
